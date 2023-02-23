@@ -18,7 +18,7 @@ If you have any questions regarding the correct administration technique, specif
  
  
  
-[Assessment Sessions and Subsessions](Assessment Sessions and Subsessions)
+[Assessment Sessions and Subsessions](Assessment%20Sessions%20and%20Subsessions)
   * [I. CNB Sessions and Subsessions](Assessment-Sessions-and-Subsessions#i-cnb-sessions-and-subsessions)
   * [II. To return and finish your CNB administration](Assessment-Sessions-and-Subsessions#ii-to-return-and-finish-your-cnb-administration)
   * [III. Logging Out of The WebCNP Webpage](Assessment-Sessions-and-Subsessions#iii-logging-out-of-the-webcnp-webpage)
