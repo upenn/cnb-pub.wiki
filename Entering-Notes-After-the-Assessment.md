@@ -1,5 +1,4 @@
 For In-Person Assessments, click on the WebCNP home page (https://webcnp.med.upenn.edu), then click on the "View Results / Scores" link
-![Screen_Shot_2021-08-30_at_2.38.30_PM](uploads/648a51bd7fc027976c50b0b40ef7fa2b/Screen_Shot_2021-08-30_at_2.38.30_PM.png)
 
 For Virtual / Remote Assessments, click on the WebCNP home page page, then click on the "View Results / Scores" link
 
@@ -17,8 +16,6 @@ Once you select the "Advanced Search (i) link that will now be your default sear
 
 4. Click on the gray button "List Sessions" on the right hand side of the screen.
             (Data should load) 
-
-![Screen_Shot_2021-08-30_at_2.46.57_PM](uploads/fc62d61e0315d4124203fabaed3d2c0d/Screen_Shot_2021-08-30_at_2.46.57_PM.png)
 
 
 5. Scroll down the page, until you can see the results listed for your SubjectID 
