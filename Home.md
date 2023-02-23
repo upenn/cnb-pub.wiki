@@ -37,7 +37,7 @@ If you have any questions regarding the correct administration technique, specif
 [About Virtual Assessments](About%20Virtual%20Assessments)
  
  
-[Assessment Procedures](Assessment Procedures)
+[Assessment Procedures](Assessment%20Procedures)
   * [In Person Assessment Procedures](Assessment-Procedures#in-person-assessment-procedures)
   * [Completing the Assessment - In Person Assessment](Assessment-Procedures#completing-the-assessment-in-person-assessment)
   * [Virtual / Remote Assessment Procedures](Assessment-Procedures#virtual-remote-assessment-procedures)
