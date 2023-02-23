@@ -4,11 +4,7 @@ For In-Person Assessments, click on the WebCNP home page (https://webcnp.med.upe
 For Virtual / Remote Assessments, click on the WebCNP home page page, then click on the "View Results / Scores" link
 
 
-![Screen_Shot_2021-08-30_at_2.57.04_PM](uploads/9d98a6177d4b2f9a672b65f0a9cec6c3/Screen_Shot_2021-08-30_at_2.57.04_PM.png)
-
-
 1. Click on the link that says "Advanced Search (i)" link on the right hand side of the screen.  The "default" is the "basic search" page, but it does not offer enough refinement in terms of what data to search for.  
-![Screen_Shot_2021-08-30_at_3.02.46_PM](uploads/b05714d08e396fe28d58e6b9e08c190f/Screen_Shot_2021-08-30_at_3.02.46_PM.png)
 
 Once you select the "Advanced Search (i) link that will now be your default search page for any future searches.  
 
@@ -29,11 +25,9 @@ Once you select the "Advanced Search (i) link that will now be your default sear
 
 
 6. Click on the gray “View” button next to the record you want to query
-![Screen_Shot_2021-08-30_at_2.47.20_PM](uploads/332a52e3a4acd2e597c1dd878cac940d/Screen_Shot_2021-08-30_at_2.47.20_PM.png)
 
 
 7. Enter your comments in the second white box.  Notice the top white box “log” has the test acronym and the notes you entered during the “Test Status pages”.  You cannot edit this box or enter any notes.
-![Screen_Shot_2021-08-30_at_2.47.35_PM](uploads/0d4229cc557a924c626c6a8b8becabf2/Screen_Shot_2021-08-30_at_2.47.35_PM.png)
 
 8. When you have finished entering your notes click on the "Update Admin Comments" button.
  
