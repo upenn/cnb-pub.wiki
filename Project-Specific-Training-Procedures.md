@@ -40,9 +40,5 @@ The CNB Team will be able to determine the validity and the administration of th
 
 
 
-Please refer to the below sections for your project specific training instructions!
-
-- [ProNET](ProNET)
-- [PRESCIENT](PRESCIENT)
 
 
