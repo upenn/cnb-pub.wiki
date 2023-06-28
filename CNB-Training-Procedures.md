@@ -30,7 +30,7 @@ A passing score of 90% is required for each of the modules 2 through 4  quizzes.
 We recommend practicing administering the CNB battery (all tasks, from start to finish) a minimum of 4 times before you record your Standardized Assessment Video to ensure you are familiar with all procedures, instructions, optimal cadence and intonation for administration of the materials.
  
 ### 6.  Standardized Assessment Video Recording & Submission
-All trainees are required to record a video of themselves administering the ProNET CNB Battery to a practice participant for review and feedback by the CNB team.  
+All trainees are required to record a video of themselves administering the CNB Battery to a practice participant for review and feedback by the CNB team.  
 
 Requirements for recording your assessment:
 - - #### A practice participant 
@@ -57,4 +57,4 @@ The assessment video you upload is on a secure server which is accessible by lim
 The standardized video assessment recording will be reviewed by a CNB trainer within 10 days, upon receipt of the video. Optimally, the trainee will receive a "certificate of completion" for the CNB training upon a passing score. If the trainee does not pass the CNB certification criteria, I will be in touch with next steps.  The trainee will receive a detailed feedback report based off of their submitted CNB Video Assessment for either of the aforementioned outcomes.
 
 ## Training Information
-You will need training links to complete your standardized video assessment!  Please proceed to the [Project Specific Training Procedures](Project-Specific-Training-Procedures) page for project specific materials.  
+You will need training links to administer and record your standardized video assessment!  Please proceed to the [Training Procedures](Training-Procedures) page for training specific materials.  
