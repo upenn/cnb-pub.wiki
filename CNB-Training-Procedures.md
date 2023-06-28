@@ -56,5 +56,5 @@ The assessment video you upload is on a secure server which is accessible by lim
 ### 7. Feedback and CNB Training Certification Determination (Pass/Fail)
 The standardized video assessment recording will be reviewed by a CNB trainer within 10 days, upon receipt of the video. Optimally, the trainee will receive a "certificate of completion" for the CNB training upon a passing score. If the trainee does not pass the CNB certification criteria, I will be in touch with next steps.  The trainee will receive a detailed feedback report based off of their submitted CNB Video Assessment for either of the aforementioned outcomes.
 
-## Project Specific Training Information
-As each project is unique, so is the training links needed to complete your standardized video assessment!  Please proceed to the [Project Specific Training Procedures](Project-Specific-Training-Procedures) page for project specific materials.  
+## Training Information
+You will need training links to complete your standardized video assessment!  Please proceed to the [Project Specific Training Procedures](Project-Specific-Training-Procedures) page for project specific materials.  
