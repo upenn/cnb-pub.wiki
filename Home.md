@@ -24,16 +24,7 @@ If you have any questions regarding the correct administration technique, specif
   * [III. Logging Out of The WebCNP Webpage](Assessment-Sessions-and-Subsessions#iii-logging-out-of-the-webcnp-webpage)
   * [IV. CNB Battery Status](Assessment-Sessions-and-Subsessions#iv-cnb-battery-status)
  
- 
- 
-[CNB Tasks and Test Statuses](CNB%20Tasks%20and%20Test%20Statuses)
-  * [I. Assigning Test Status and Comments](Assessment-Sessions-and-Subsessions#i-cnb-sessions-and-subsessions)
-  * [II. Deciding when you should skip a CNB task](CNB%20Tasks%20and%20Test%20Statuses#ii-deciding-when-you-should-skip-a-cnb-task)
-  * [III. How to Skip a CNB test](CNB%20Tasks%20and%20Test%20Statuses#iiii-how-to-skip-a-test)
-  * [IV. Test Comments](Test%20Comments#iv-test-comments)
- 
- 
- 
+
 [About Virtual Assessments](About%20Virtual%20Assessments)
  
  
