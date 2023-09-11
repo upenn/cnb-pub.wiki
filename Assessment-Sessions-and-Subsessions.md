@@ -11,13 +11,14 @@ You should quit a CNB testing session only at appropriate break points, which do
 
 ## II. To return and finish your CNB administration
 
-1. Log into WebCNP platform 
-2. Enter the same demographic information that you entered before for your participant (subject ID, family ID, battery and site ID). 
-3. In the next page (see below), confirm the demographic information matches what you entered during the previous testing subsession of this battery and that it belongs to same participant you were testing before. Make sure the Continue Battery button is checked (on the top of the page) and then click on Submit. 
-4. The next page will begin with the next task in the battery after the last administered task in the previous subsession. From this point on you will continue to administer the CNB tests until you complete the entire battery.
-5.  After submitting the Test Status and Comments for the last CNB task of your battery, the page below will indicate whether you have successfully completed the battery. Now, you need to give the entire CNB battery a final Session Status (these codes follow the same criteria as the ones you chose to assign a Session Status for the first CNB session sitting/subsession). 
-6. After assigning a Session Status for the complete battery and writing down all the Comments for any disturbances or technical problems occurred, click on Submit. 
-7. You have now successfully completed your WebCNP (CNB) administration. The program will bring you back to the first demographic information page. From there you can log out of the CNB.
+You can resume an unfinished CNB session if no more than 24 hours have passed since the testing had started, using the session link created after you submitted the demographic page.
+
+If more than 24 hours have passed, the link and session have expired. To resume testing, you will have to re-register the participant. After obtaining a new link, you can skip the tasks already completed to reach the point where you left off testing. To skip a task, you can press the 'Command' and period keys (on Mac) or the 'Control' and period keys (on all other computers). A few notes to keep in mind in those cases:
+
+1. Make sure to enter the same demographic information that you entered before for your participant (subject ID, battery, and site ID). 
+2. After the session, make sure to edit the session Visit ID, under [Edit Sessions](https://webcnp.med.upenn.edu/sessions/), to indicate that this is the second session.
+
+_Note_: Conventions for naming visit IDs are up to your PI. If your study includes multiple visits, each indicated by a visit number, you can indicate the specific session number by adding an underscore followed by the session number. For example, if A participant completed the second visit in two sessions, you could edit the visit ID for the first session as "2_1" and the second session as "2_2".
 
 ## III. Logging Out of The WebCNP Webpage
 
@@ -29,22 +30,17 @@ You can now close the web-browser of WebCNP.
 
 ## IV. CNB Test Status and CNB Battery Status
 
-After the completion of each task within the battery or even when you skip a task, the prompt below will appear once you submit the Test Status and Comments.
+After the completion of each task within the battery or even when you skip a task, the prompt below will appear:
 
 This page displays all tests you have already administered to the participant, even those you have skipped. It also tells you whether the participant can take a break (usually of 5 to 15 min) as well as the name of the next upcoming test you will administer.
+<img width="1227" alt="Screen Shot 2023-09-11 at 4 23 35 PM" src="https://github.com/upenn/cnb-pub/assets/109687073/4980433e-3d3c-4ec4-a88c-dd5a308241d5">
 
 Note: The picture above depicts a point in the battery where a break is not allowed (i.e., through the message “This is NOT a recommended break point”).
 
 \-If the participant can’t continue testing, you may quit, but beware you are doing so at an inappropriate break point, which may invalidate some tests in the battery if they will be completed at another CNB session sitting/subsession.
 
-\-You may take a break or quit a battery when you see the message: “This is a recommended break point”. If you quit at an inappropriate time, make sure to comment why you did so in the CNB Session Comments box.
-
-When you have completed an entire WebCNP (CNB) session, you will be directed to a page asking you to give the entire CNB session a status code (shown below):
+\-You may take a break or quit a battery when you see the message: “This is a recommended break point”. If you quit at an inappropriate time, make sure to comment why you did so in the Notes box on ProctTrack.
 
 Note: The CNB session refers to the entire battery, while subsessions refer to different sittings for the same WebCNP (CNB) session. In other words, a CNB session will have multiple subsessions only if you complete an administration of a battery to the same participant in multiple sittings.
-
-After assigning a Session Status for the complete battery and writing down all the Comments for it, click on Submit.
-
-Note: Session Status for the complete battery (i.e., CNB) session) has the same labels as the ones for tests: C1, C2, C3, I1, I2, I3 and T. All statuses other than C1 require a comment.
 
 The quality of the data refers to how well you believe the data reflect the participant’s best performance and not whether you think the participant got most of the answers correct for each test. A number 2 or 3 (for the quality of data) should be used if something occurred to distract the participant’s attention or if something interrupted ANY of the tests within the battery (e.g., technical malfunctioning of the computer mouse, a person walking in the room during the administration or the participant responding to questions randomly (without applying himself/herself to the task)). For more scenarios where data is compromised refer to section “Assigning Test Status and Comments”.
