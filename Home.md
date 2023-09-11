@@ -4,10 +4,10 @@ The goal of this wiki is to serve as a reference guide both for individuals comp
  
 If you have any questions regarding the correct administration technique, specific tests, scoring code or how to answer participant questions do not hesitate to contact the CNB Team.
  
-[Task Administration Guidelines](Task%20Administration%20Guidelines)
-  * [I. Choose a Quiet and Comfortable Test Setting](Task%20Administration%20Guidelines#i-choose-a-quiet-and-comfortable-test-setting)
-  * [II. Position Yourself So as Not to Distract the Participant](Task%20Administration%20Guidelines#iiposition-yourself-so-as-not-to-distract-the-participant)
-  * [III. Read ALL Instructions Out Loud](Task%20Administration%20Guidelines#iiiread-all-instructions-out-loud)
+[Task Administration General Guidelines](Task%20Administration%20General%20Guidelines)
+  * [I. Choose a Quiet and Comfortable Test Setting](Task%20Administration%20General%20Guidelines#i-choose-a-quiet-and-comfortable-test-setting)
+  * [II. Position Yourself So as Not to Distract the Participant](Task%20Administration%20General%20Guidelines#iiposition-yourself-so-as-not-to-distract-the-participant)
+  * [III. Read ALL Instructions Out Loud](Task%20Administration%20General%20Guidelines#iiiread-all-instructions-out-loud)
   * [IV. Answering Questions about the Instructions](Task-Administration-Guidelines#iv-answering-questions-about-the-instructions)
   * [V. Answering Questions About Practice Trials](Task-Administration-Guidelines#v-answering-questions-about-practice-trials)
   * [VI. Do Not Read Test Items to the Participant](Task-Administration-Guidelines#vi-do-not-read-test-items-to-the-participant)
