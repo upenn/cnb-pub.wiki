@@ -2,13 +2,12 @@
 
 The CNB interface records a "session" with a date and time stamp when you initiate a CNB battery within the WebCNP platform. Ideally, all participants will complete a CNB battery within one "sitting" or during their scheduled assessment time. If for whatever reason the participant cannot complete the CNB in one sitting, you will need to log out of the interface and a subsequent session (subsession) will be recorded the next time you attempt to complete the partially finished CNB assessment battery.
 
-If you choose to QUIT a CNB testing session you will need to click on the “Quit” octagon button after submitting a Test Status and Comments as explained in the previous section. This will automatically bring you to the page shown below: Note: Remember to try to quit a CNB session only at appropriate break points. For virtual / remote sessions, you can quit by closing the browser when you are at the blue-inter test page. The red “Quit” octagon is not part of a virtual / remote CNB assessment platform.
+If you choose to QUIT a CNB testing session you will need to click on the “Quit” octagon button after completing a task. This will automatically bring you to the page below indicating that you have quit the battery. You can then close the browser tab.
+<img width="1268" alt="Screen Shot 2023-09-11 at 2 20 07 PM" src="https://github.com/upenn/cnb-pub/assets/109687073/5ff35b04-9c0c-4b7c-bdde-d05619a44311">
 
-Here you will need to enter a Session Status code and Comments explaining why you quit the battery. Automatically, the given Session Status is set to I1, standing for an incomplete session with good data collected. The Session Status codes are the same as the Test Status codes, except they have to do with the entire group of tests you have administered thus far. If all tests administered by you have complete good data but you needed to quit the battery and continue it on another day, then an I1 code is appropriate, followed by the Comments explaining why you had to quit the battery.
+ProctTrack will automatically mark the remaining tasks as "Skipped" and will auto-populate the comment to indicate that the assessment was quit. You should use the notes box at the end to indicate why the assessment was terminated prematurely.
 
 You should quit a CNB testing session only at appropriate break points, which do not interfere with immediate and delayed memory tasks such as the Penn Facial Memory Test (cpf-2.01). The message “This is a recommended break point” will appear on the continue/quit page presented after you submit the Test Status of a particular CNB test. The message “This is NOT a recommended break point” will indicate you should not take a break at that point of the CNB battery.
-
-After submitting your Session Status and Comments you will be taken back to the first demographic info page. The WebCNP (CNB) session will then be officially over.
 
 ## II. To return and finish your CNB administration
 
