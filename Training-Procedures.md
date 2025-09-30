@@ -60,7 +60,7 @@ After some practice and when you feel ready to record and submit your self-mock 
 - We do not share the video with anyone or give anyone outside access to the server
 - We will not use your video without your explicit permission for any other purposes
 
-## 4. Results & Certification
+## 4. Training Results & Certification
 
 Your mock video submission will be reviewed by the CNB Trainer within a few days, and we will share a detailed feedback report.
 
