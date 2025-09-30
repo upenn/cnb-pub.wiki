@@ -24,8 +24,8 @@ Test specific training video modules are designed to illustrate how to administe
 ### Full Battery Assessment
 The “Full Battery Assessment” is a video demonstration of how to administer a complete CNB battery, from start to finish.  A quiz will follow this module to ensure sufficient understanding of the covered materials.
  
-A passing score of 90% is required for the online training modules. If the trainee fails to attain this proficiency then the trainee will be contacted by me for further instructions. Once this requirement has been satisfied then the trainee will be permitted to advance to next part of the training.
+** A passing score of 90% is required for the online training modules. If the trainee fails to attain this proficiency then the trainee will be contacted by me for further instructions. Once this requirement has been satisfied then the trainee will be permitted to advance to next part of the training.
  
 
-## Training Information
-Information on how to record your standardized video assessment!  Please proceed to the [Training Procedures](Training-Procedures) page for training specific materials.  
+## Information on how to record your standardized video assessment!  
+Please proceed to the [Training Procedures](Training-Procedures) page for training specific materials.  
