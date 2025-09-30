@@ -28,5 +28,5 @@ The “Full Battery Assessment” is a video demonstration of how to administer 
  
 
 ## Information on how to record your standardized video assessment!  
-Please proceed to the [Recording Mock Video](Training-Procedures-(AMP_SCZ-PennCNB-Battery)) page for training specific materials.  
+Please proceed to the [Recording Mock Video](Training-Procedures-(AMP_SCZ-PennCNB-Battery)) page for specific instructions.  
 
